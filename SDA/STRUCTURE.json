@@ -1,0 +1,38 @@
+{
+  "$meta": {
+    "version": 1,
+    "importance": {
+      "js": "CORE"
+    },
+    "skip_by_default": [
+      "pdfjs"
+    ]
+  },
+  "ANSWERS_FORMAT.md": "Defines the supported answers.json schema and question types.",
+  "index.html": "Entry page for browsing the exam library.",
+  "exam.html": "Page shell for taking an exam and viewing its PDF.",
+  "js": {
+    "app.js": "Loads and renders the GitHub-backed exam library and navigation.",
+    "exam.js": "Parses answer data, renders questions, tracks progress, scores attempts, and displays PDFs.",
+    "github.js": "Reads the GitHub repository tree and constructs exam asset URLs.",
+    "store.js": "Caches downloaded exam assets and persists local answer progress."
+  },
+  "css": {
+    "style.css": "Application and exam interface styles."
+  },
+  "exam": {
+    "README.md": "Documents the directory convention used to add exam datasets.",
+    "Cuối Kì ": {
+      "GDQPAN": {
+        "answers.json": "Answer key for the GDQPAN end-of-semester-I exam.",
+        "questions.pdf": "Question paper for the GDQPAN end-of-semester-I exam."
+      }
+    }
+  },
+  "manifest.json": "Progressive Web App manifest.",
+  "sw.js": "Service worker registration and application caching behavior.",
+  "icons": {
+    "icon.svg": "Application icon.",
+    "icon-maskable.svg": "Maskable Progressive Web App icon."
+  }
+}
